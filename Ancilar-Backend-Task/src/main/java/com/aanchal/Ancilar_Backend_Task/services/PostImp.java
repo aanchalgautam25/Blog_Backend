@@ -39,7 +39,7 @@ public class PostImp implements PostService{
     }
 
     @Override
-    public void delete(Long id) {
+    public void delete(String id) {
         ps.deleteById(id);
     }
 }

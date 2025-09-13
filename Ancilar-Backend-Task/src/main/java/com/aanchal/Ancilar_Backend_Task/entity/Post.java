@@ -28,8 +28,8 @@ public class Post {
 
     Date createdAt;
 
-    // Cascade delete -> removes comments when post is deleted
-    @OneToMany(mappedBy = "post", cascade = CascadeType.ALL, orphanRemoval = true)
+
+    @OneToMany(mappedBy = "post", cascade = CascadeType.ALL)
     private List<Comment> comments = new ArrayList<>();
 
     public String getId() {

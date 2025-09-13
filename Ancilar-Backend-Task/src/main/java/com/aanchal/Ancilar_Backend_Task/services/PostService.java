@@ -12,5 +12,5 @@ public interface PostService {
 
     Optional<Post> updatePost(String id , String title , String content) ;
 
-    void delete(Long id);
+    void delete(String id);
 }
